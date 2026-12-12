@@ -1,4 +1,3 @@
-# coffee-shop-sales-dashboard
 # Coffee Shop Sales Analysis & Dashboard
 
 University project for SCIM210 Professional Skills in Industrial Mathematics and Data Science I, Mahidol University.
