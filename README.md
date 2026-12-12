@@ -3,8 +3,8 @@
 
 University group project (6 members) for SCIM210 Professional Skills in Industrial Mathematics and Data Science I, Mahidol University.
 
-![Sales Overview](sales_overview.png)
-![Product & Hourly Analysis](product_hourly_analysis.png)
+![Sales Overview](sales_overview.PNG)
+![Product & Hourly Analysis](product_hourly_analysis.PNG)
 
 ## Data
 149,116 transactions with 11 variables from 3 New York City stores (Astoria, Hell's Kitchen, Lower Manhattan), January-June 2023, covering 9 product categories and 29 product types.
