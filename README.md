@@ -7,7 +7,7 @@ University project for SCIM210 Professional Skills in Industrial Mathematics and
 
 ## Data
 149,116 transactions with 11 variables from 3 New York City stores (Astoria, Hell's Kitchen, Lower Manhattan), January-June 2023, covering 9 product categories and 29 product types.
-Source: [add the dataset source link]
+Source: 
 
 ## Task
 - Designed the dashboard after professor feedback: split one cluttered 9-chart dashboard into 2 focused dashboards (Sales Overview, Product & Hourly Analysis)
