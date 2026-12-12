@@ -22,7 +22,7 @@ Source:
 - Premium Beans earn about $43 per transaction vs. about $3.50 for Bakery items
 
 ## Tools
-Tableau Desktop (calculated fields, LOD expressions), LaTeX
+Tableau Desktop
 
 ## Files
 - `sales_overview.PNG`, `product_hourly_analysis.PNG`: dashboard screenshots
